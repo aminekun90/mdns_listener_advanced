@@ -2,6 +2,18 @@
 
 This file contains a list of all the changes made to this project.
 
+## v4.1.2
+
+**Security.** No API change, no runtime dependency.
+
+- 27 Dependabot alerts fixed in the dev toolchain: vite (critical, dev server RCE),
+  cross-spawn, tar (via node-gyp), glob, minimatch, semver; `yarn npm audit`
+  reports nothing
+- `node-gyp` and `minimatch` pinned in `resolutions` until glob and fsevents
+  pick up the patched majors
+- dev dependencies bumped to their latest minor: Vite 8.4, Vitest 5.1, ESLint 10.17,
+  typescript-eslint 8.77; TypeScript stays on 6.0 (typescript-eslint supports < 6.1)
+
 ## v4.1.1
 
 **Security and tooling.** No API change.
